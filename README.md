@@ -1,7 +1,8 @@
 # Almacén – Control de stock y operaciones internas
 
 **Cliente:** Vistacampo Centro Terapéutico  
-**Tipo de proyecto:** Aplicación web interna (inventario, pedidos, mantenimiento)
+**Tipo de proyecto:** Aplicación web interna (inventario, pedidos, mantenimiento)  
+**En vivo:** https://almacen-vc.vercel.app · **Categoría:** Web app · automatización · **Estado:** en producción
 
 ---
 
@@ -52,3 +53,8 @@ Vistacampo dispone de una herramienta única para operaciones internas: pedidos,
 ---
 
 *Desarrollado por [Nombre de la agencia].*
+
+---
+
+**Construido por [creativ3](https://allok.fun)** — software y automatización para negocios.
+[Ver el portafolio](https://allok.fun/projects) · [Pedir cotización](https://allok.fun/cotizar)
